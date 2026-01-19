@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blindagem Mental | Matheus Almeida Toledo</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    <!-- AOS Library (Animate on Scroll) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* Gradiente Vermelho Premium */
+        .red-text {
+            background: linear-gradient(to right, #7f1d1d, #ef4444, #991b1b, #f87171, #7f1d1d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .red-bg {
+            background: linear-gradient(to right, #991b1b, #7f1d1d);
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .btn-glow:hover {
+            box-shadow: 0 0 30px rgba(185, 28, 28, 0.5);
+            transform: scale(1.05);
+        }
+
+        /* Mockup 3D Animation */
+        .ebook-mockup {
+            transition: transform 0.5s ease;
+            transform: perspective(1000px) rotateY(-15deg) rotateX(5deg);
+        }
+        .ebook-mockup:hover {
+            transform: perspective(1000px) rotateY(0deg) rotateX(0deg);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #050505; }
+        ::-webkit-scrollbar-thumb { background: #991b1b; border-radius: 10px; }
+
+        .shimmer {
+            position: relative;
+            overflow: hidden;
+        }
+        .shimmer::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.2), transparent);
+            transform: rotate(45deg);
+            animation: shimmer 3s infinite;
+        }
+        @keyframes shimmer {
+            0% { transform: translateX(-100%) rotate(45deg); }
+            100% { transform: translateX(100%) rotate(45deg); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1️⃣ HERO SECTION -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden px-4">
+        <!-- Background Glows -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-red-900/10 rounded-full blur-[120px]"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-red-600/5 rounded-full blur-[120px]"></div>
+        </div>
+
+        <div class="relative z-10 text-center max-w-5xl">
+            <h1 data-aos="fade-down" data-aos-duration="1000" class="text-5xl md:text-8xl font-black mb-6 tracking-tighter">
+                SER POBRE MENTAL <br> <span class="red-text uppercase">NÃO É OPÇÃO.</span>
+            </h1>
+            <p data-aos="fade-up" data-aos-delay="300" class="text-xl md:text-2xl text-gray-400 mb-10 max-w-2xl mx-auto italic">
+                Você não nasceu para sobreviver. Você nasceu para <span class="text-white font-bold">dominar</span> sua própria mente.
+            </p>
+            
+            <div data-aos="zoom-in" data-aos-delay="600">
+                <!-- SCROLL PARA O FINAL -->
+                <a href="#final-cta" class="red-bg btn-glow shimmer text-white font-black py-5 px-10 rounded-full text-lg uppercase tracking-widest transition-all inline-block">
+                    QUERO BLINDAR MINHA MENTE
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2️⃣ DOR E IDENTIFICAÇÃO -->
+    <section class="py-24 px-4 bg-[#080808]">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 data-aos="fade-up" class="text-3xl md:text-5xl font-bold mb-16 italic text-gray-300">
+                O quanto você está cansado de ser seu próprio inimigo?
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div data-aos="fade-right" data-aos-delay="100" class="glass p-8 rounded-2xl border-red-900/20 text-center">
+                    <i data-lucide="zap-off" class="w-10 h-10 text-red-600 mb-4 mx-auto"></i>
+                    <p class="text-lg text-gray-400">Esforço máximo com resultados medíocres?</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="200" class="glass p-8 rounded-2xl border-red-900/20 text-center">
+                    <i data-lucide="clock" class="w-10 h-10 text-red-600 mb-4 mx-auto"></i>
+                    <p class="text-lg text-gray-400">Procrastinação que rouba seus sonhos?</p>
+                </div>
+                <div data-aos="fade-left" data-aos-delay="300" class="glass p-8 rounded-2xl border-red-900/20 text-center">
+                    <i data-lucide="shield-alert" class="w-10 h-10 text-red-600 mb-4 mx-auto"></i>
+                    <p class="text-lg text-gray-400">Autosabotagem quando o sucesso se aproxima?</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3️⃣ A VIRADA DE CHAVE -->
+    <section class="py-32 px-4 relative overflow-hidden text-center">
+        <div data-aos="zoom-out" class="max-w-6xl mx-auto">
+            <span class="text-red-600 font-bold tracking-[0.3em] uppercase mb-4 block">A Realidade Crua</span>
+            <h2 class="text-4xl md:text-6xl font-black mb-12 leading-tight">
+                O PROBLEMA NÃO É O DINHEIRO.<br>
+                É O SEU <span class="red-text underline">MODELO MENTAL.</span>
+            </h2>
+            <div class="inline-block p-12 rounded-full border border-red-900/30 bg-red-950/10">
+                <p class="text-2xl md:text-4xl font-light italic text-gray-300">
+                    "Mente fraca cria vidas limitadas."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4️⃣ O QUE É O EBOOK (MOCKUP) -->
+    <section class="py-24 px-4 bg-gradient-to-b from-transparent to-[#0a0a0a]">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div data-aos="fade-right" class="relative">
+                <div class="ebook-mockup mx-auto w-64 h-96 bg-zinc-900 rounded-r-lg shadow-2xl border-y border-r border-red-600/30 flex flex-col justify-between p-6 overflow-hidden relative group">
+                    <div class="absolute inset-0 red-bg opacity-10"></div>
+                    <div class="relative z-10">
+                        <div class="w-12 h-1 bg-red-600 mb-4"></div>
+                        <h3 class="text-2xl font-black text-white">BLINDAGEM MENTAL</h3>
+                        <p class="text-[10px] text-red-500 tracking-widest uppercase font-bold">Protocolo de Elite</p>
+                    </div>
+                    <div class="relative z-10 mt-auto">
+                        <p class="text-[10px] text-gray-500 uppercase">Guia de Reprogramação Cerebral</p>
+                    </div>
+                </div>
+                <div class="absolute -bottom-10 left-1/2 -translate-x-1/2 w-48 h-10 bg-red-600/10 blur-3xl rounded-full"></div>
+            </div>
+            
+            <div data-aos="fade-left">
+                <h2 class="text-4xl font-bold mb-6 italic">O seu protocolo de guerra.</h2>
+                <ul class="space-y-6 text-gray-300">
+                    <li class="flex items-start gap-4">
+                        <i data-lucide="target" class="text-red-600 mt-1"></i>
+                        <span><strong class="text-white">Reprogramação:</strong> Resete crenças de escassez e inferioridade.</span>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <i data-lucide="shield-check" class="text-red-600 mt-1"></i>
+                        <span><strong class="text-white">Foco de Combate:</strong> Aprenda a ignorar o ruído e focar no alvo.</span>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <i data-lucide="zap" class="text-red-600 mt-1"></i>
+                        <span><strong class="text-white">Ação:</strong> Transforme medo em impulso imediato.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5️⃣ TRANSFORMAÇÃO -->
+    <section class="py-24 px-4 bg-zinc-950">
+        <div class="max-w-5xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div data-aos="fade-right" class="p-10 border border-red-900/40 bg-red-950/20 rounded-3xl">
+                    <h3 class="text-red-500 font-bold mb-4 uppercase tracking-widest text-sm">Mentalidade Escassa</h3>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex gap-3"> <i data-lucide="x-circle" class="w-5 text-red-900"></i> Medo da crítica</li>
+                        <li class="flex gap-3"> <i data-lucide="x-circle" class="w-5 text-red-900"></i> Estagnação financeira</li>
+                        <li class="flex gap-3"> <i data-lucide="x-circle" class="w-5 text-red-900"></i> Reclamação constante</li>
+                    </ul>
+                </div>
+
+                <div data-aos="fade-left" class="p-10 border border-red-600/30 bg-zinc-900 rounded-3xl relative overflow-hidden">
+                    <div class="absolute top-0 right-0 p-4 opacity-5">
+                        <i data-lucide="trending-up" class="w-20 h-20 text-red-600"></i>
+                    </div>
+                    <h3 class="text-red-500 font-bold mb-4 uppercase tracking-widest text-sm">Mente Blindada</h3>
+                    <ul class="space-y-4 text-gray-200">
+                        <li class="flex gap-3"> <i data-lucide="check-circle" class="w-5 text-red-600"></i> Confiança inabalável</li>
+                        <li class="flex gap-3"> <i data-lucide="check-circle" class="w-5 text-red-600"></i> Execução implacável</li>
+                        <li class="flex gap-3"> <i data-lucide="check-circle" class="w-5 text-red-600"></i> Visão de longo prazo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6️⃣ CTA FINAL -->
+    <section id="final-cta" class="py-32 px-4 relative">
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <h2 data-aos="fade-down" class="text-4xl md:text-7xl font-black mb-8 leading-none italic uppercase">
+                OU VOCÊ CONTROLA SUA MENTE, <br>
+                <span class="red-text">OU ELA CONTROLA VOCÊ.</span>
+            </h2>
+            
+            <p data-aos="fade-up" class="text-xl text-gray-400 mb-12">
+                Garanta seu acesso agora e inicie sua reprogramação mental.
+            </p>
+
+            <div data-aos="zoom-in" class="inline-block glass p-2 rounded-3xl border-red-900/30">
+                <!-- BOTÃO FINAL COM LINK KIWIFY -->
+                <a href="https://pay.kiwify.com.br/tT32V8b" target="_blank" class="red-bg text-white font-black py-6 px-16 rounded-2xl text-xl md:text-2xl uppercase btn-glow transition-all shimmer inline-block">
+                    COMEÇAR MINHA TRANSFORMAÇÃO AGORA
+                </a>
+            </div>
+            
+            <!-- SELO DE SEGURANÇA (FOI REMOVIDO O ACESSO POR EMAIL) -->
+            <div class="mt-8 flex justify-center text-gray-500">
+                <div class="flex items-center gap-2">
+                    <i data-lucide="shield-check" class="w-5 text-red-900"></i>
+                    <span class="text-sm tracking-widest uppercase font-bold text-gray-600">Pagamento 100% Seguro</span>
+                </div>
+            </div>
+        </div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-red-600/5 rounded-full blur-[120px] -z-10"></div>
+    </section>
+
+    <!-- FOOTER COM COPYRIGHT -->
+    <footer class="py-12 text-center border-t border-white/5 text-gray-500 text-sm">
+        <div class="max-w-4xl mx-auto px-4">
+            <p class="mb-2">Copyright 2026 Matheus Almeida Toledo</p>
+            <p class="opacity-40 text-[10px] uppercase tracking-[0.2em]">Todos os direitos reservados • Protocolo Blindagem Mental</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Iniciar Animações de Scroll
+        AOS.init({
+            duration: 1000,
+            once: true,
+            easing: 'ease-out-quad'
+        });
+
+        // Carregar Ícones
+        lucide.createIcons();
+    </script>
+</body>
+</html>
